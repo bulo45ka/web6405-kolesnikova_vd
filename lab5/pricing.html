@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>тарифы — FUSIC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="about.html" class="logo">
+            <img src="images/logo.png" alt="FUSIC" class="logo-img">
+        </a>
+        <nav class="main-nav">
+            <a href="about.html" class="nav-link">о нас</a>
+            <a href="benefits.html" class="nav-link">плюсы</a>
+            <a href="reviews.html" class="nav-link">отзывы</a>
+            <a href="faq.html" class="nav-link">вопросы</a>
+            <a href="pricing.html" class="nav-link active">тарифы</a>
+            <a href="auth.html" class="nav-link">вход</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+
+        <h1 class="section-title">тарифы подписки</h1>
+        <p class="pricing-intro">
+            базовая версия бесплатна. полный доступ ко всем медитациям
+            открыт по подписке - дешевле чашки кофе в день.
+            тарифы приезжают с сервера и сами обновляются раз в 5 минут.
+        </p>
+
+        <table class="practices-table">
+            <thead>
+                <tr>
+                    <th>тариф</th>
+                    <th>цена</th>
+                    <th>доступ</th>
+                    <th>первая неделя</th>
+                </tr>
+            </thead>
+            <tbody id="pricing-body">
+                <tr>
+                    <td colspan="4" class="col-center">загружаем тарифы...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="pricing-status">
+            <span id="pricing-status">связываемся с сервером...</span>
+            <button type="button" class="btn-refresh" id="pricing-refresh">обновить сейчас</button>
+        </p>
+
+        <div class="pricing-error" id="pricing-error" hidden>
+            <p id="pricing-error-text"></p>
+            <button type="button" class="btn-retry" id="pricing-retry">повторить попытку</button>
+        </div>
+
+        <p class="note">
+            оплата картой любого банка. отменить подписку можно в любой момент
+            в настройках приложения.
+        </p>
+
+    </main>
+
+    <script src="js/pricing.js"></script>
+</body>
+</html>
